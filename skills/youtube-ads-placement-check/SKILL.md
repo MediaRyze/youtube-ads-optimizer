@@ -30,14 +30,14 @@ Tool names differ, so the steps say what to read. What cannot be read is "not ch
 3. Cost, impressions and conversions by age, gender, parental status and audience segment.
 4. Existing exclusions, for campaigns and the whole account.
 
-**From files:** in Google Ads open Insights and reports, When and where ads showed, Where ads showed. Download it with the columns above. Add the demographics and audiences tables.
+**From files:** in Google Ads open Insights and reports, When and where ads showed, Where ads showed. Export it with the columns above. Add the demographics and audiences tables.
 
 ## Checks
 
 Limits here are rules of thumb. T is the target cost. No target: total cost / total conversions of the campaign. If the campaign has no conversions at all, say that tracking may be missing and skip check 4.
 
 1. **How much is visible.** Divide the cost of listed placements by the campaign cost. Google leaves out very small placements. No cost by placement: use impressions, say so and skip check 4.
-2. **Sort the rows.** Channel or video, app, website, "youtube.com", unknown. "youtube.com" means places such as the Home feed. Do not propose it or deleted videos.
+2. **Sort the rows.** Channel or video, app, website, YouTube itself, unknown. A row named after the YouTube site as a whole means places such as the Home feed. Do not propose it or deleted videos.
 3. **Fit.** For the 30 rows with the highest cost, read the channel name and video titles. Mark:
    - does not fit: made for children when the product is not, a language customers do not speak, a topic the user ruled out;
    - look at it: the name alone does not tell;
