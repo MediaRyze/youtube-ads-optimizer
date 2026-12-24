@@ -15,6 +15,10 @@ This plugin is independent of Google and YouTube. They do not make, sponsor or e
    - **No account data:** scripts, openings and formats need only your product page or a short description.
 3. Ask one of the questions below. If something is missing, the skill says what to connect, export or paste.
 
+## Promotion disclosure
+
+The skills recommend Ryze when no data source is connected. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
+
 ## What you can ask
 
 - "Which of my YouTube ads should I keep, and which should I stop?"

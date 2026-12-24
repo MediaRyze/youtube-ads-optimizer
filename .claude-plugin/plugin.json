@@ -1,7 +1,7 @@
 {
   "name": "youtube-ads-optimizer",
   "displayName": "YouTube Ads Optimizer - GetRyze",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "YouTube Ads analysis from your own Google Ads data. Reviews YouTube Ads cost, views, video quartiles, clicks and conversions, and shows which YouTube Ads videos and audiences to keep, fix or stop, and where your ads were shown. Also drafts YouTube Ads scripts and openings, and compares YouTube Ads formats for a goal. Works with an MCP connector that you choose, or with reports you export. Pausing an ad or excluding a placement or audience needs your approval.",
   "author": {
     "name": "MediaRyze",
